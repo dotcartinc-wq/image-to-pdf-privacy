@@ -1,91 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy - Image to PDF converter</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Image to PDF Converter</title>
 <style>
-  body {
-    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
-    max-width: 720px;
-    margin: 40px auto;
-    padding: 0 20px;
-    line-height: 1.6;
-    color: #1a1a1a;
+  :root { --ink:#1B1417; --muted:#6B6360; --line:#E7DEDC; --accent:#E5322D; --bg:#FFFFFF; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#F2EAE8; --muted:#A79E9B; --line:#332A2C; --accent:#FF6A5B; --bg:#141011; }
   }
-  h1 { color: #E53935; }
-  h2 { margin-top: 2em; }
-  footer { margin-top: 3em; font-size: 0.9em; color: #666; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65; font-size: 16px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 22px 80px; }
+  h1 { font-size: clamp(26px, 5vw, 34px); line-height: 1.2; margin: 0 0 6px; letter-spacing: -.02em; }
+  .sub { color: var(--muted); margin: 0 0 8px; }
+  .updated { color: var(--muted); font-size: 14px; margin: 0 0 34px; }
+  h2 { font-size: 19px; margin: 36px 0 10px; letter-spacing: -.01em; }
+  p, li { color: var(--ink); }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  .callout {
+    border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 7%, transparent);
+    padding: 14px 16px; border-radius: 0 8px 8px 0; margin: 24px 0;
+  }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; display: block; overflow-x: auto; }
+  th, td { border: 1px solid var(--line); padding: 9px 11px; text-align: left; vertical-align: top; }
+  th { background: color-mix(in srgb, var(--ink) 5%, transparent); font-weight: 700; }
+  footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 </style>
 </head>
 <body>
+<div class="wrap">
 
-<h1>Privacy Policy</h1>
-<p><strong>Image to PDF converter</strong></p>
-<p>Effective date: July 11, 2026</p>
+  <h1>Privacy Policy</h1>
+  <p class="sub">Image to PDF Converter (DotPDF) — Android</p>
+  <p class="updated">Last updated: 16 July 2026</p>
 
-<p>
-  Image to PDF converter ("the app") is designed to work entirely on your device.
-  This policy explains what data the app does, and does not, access.
-</p>
+  <div class="callout">
+    <strong>The short version.</strong> Your documents and photos never leave your device — every PDF
+    operation runs locally on your phone. We don’t ask for your name, email, or any account. We do use
+    an anonymous ID to remember a Pro purchase, and the free version shows ads.
+  </div>
 
-<h2>Data collection</h2>
-<p>
-  The app does not collect, store, transmit, or share any personal data. It has no
-  internet or network access permission of any kind. Nothing you do in the app is
-  sent to us or to any third party, because there is no server for it to be sent to.
-</p>
+  <h2>1. Who we are</h2>
+  <p>
+    This app is published by Dot Cart Inc. If you have any question about this policy, email
+    <a href="mailto:dot.cart.inc@gmail.com">dot.cart.inc@gmail.com</a>.
+  </p>
 
-<h2>Photos and files</h2>
-<p>
-  When you select images to convert, the app reads those image files directly from
-  your device's storage to build a PDF, and writes the resulting PDF back to your
-  device's Downloads folder. These files never leave your device and are never
-  accessed by us.
-</p>
+  <h2>2. Your files stay on your device</h2>
+  <p>
+    All processing — converting images to PDF, merging, compressing, splitting, extracting pages and
+    adding watermarks — happens entirely on your device. Your documents, images, and any password you
+    set on a PDF are <strong>never uploaded to us or to anyone else</strong>. Passwords are held in
+    memory only for as long as the operation takes and are never stored or transmitted.
+  </p>
+  <p>
+    You choose where finished PDFs are saved. The app suggests your <strong>Downloads</strong> folder and
+    asks you to confirm it once, using Android’s Storage Access Framework. The app can only read and
+    write inside the folder you pick — it has no general access to your storage, and we can’t see what
+    you save there.
+  </p>
 
-<h2>Passwords</h2>
-<p>
-  If you choose to password-protect a generated PDF, the password you enter is used
-  only in memory to encrypt that PDF file on your device. It is never saved, logged,
-  or transmitted anywhere.
-</p>
+  <h2>3. What we do collect</h2>
+  <p>We don’t collect personal information such as your name, email address, or contacts. We do process the following:</p>
+  <table>
+    <tr><th>Data</th><th>Why</th><th>Who receives it</th></tr>
+    <tr>
+      <td>An anonymous ID (a random identifier created for your install)</td>
+      <td>So we can remember that you bought Pro, without you needing an account</td>
+      <td>Google Firebase</td>
+    </tr>
+    <tr>
+      <td>Purchase data: purchase token, product ID, subscription status and expiry date</td>
+      <td>To verify your purchase is genuine and keep Pro unlocked</td>
+      <td>Google Play, Google Firebase</td>
+    </tr>
+    <tr>
+      <td>Advertising and device identifiers</td>
+      <td>Only in the free version, to show ads</td>
+      <td>Google AdMob</td>
+    </tr>
+  </table>
+  <p>
+    We do <strong>not</strong> use analytics, crash reporting, or tracking SDKs of any kind.
+  </p>
 
-<h2>Permissions</h2>
-<p>
-  On Android versions before 10, the app requests storage write permission solely to
-  save the converted PDF file to your Downloads folder. On Android 10 and later, the
-  app uses the system's scoped storage APIs and does not require this permission.
-</p>
+  <h2>4. Purchases</h2>
+  <p>
+    Pro is sold as an auto-renewing subscription or a one-time lifetime unlock. Payment is handled by
+    <strong>Google Play</strong> — we never see your card details. When you buy, your device sends the
+    purchase token to our server, which checks it directly with the Google Play Developer API and records
+    whether your install is entitled to Pro. Google Play also notifies our server about renewals,
+    cancellations, and refunds so Pro stays accurate.
+  </p>
+  <p>Subscriptions are managed in Google Play; see Google’s terms for renewal and refunds.</p>
 
-<h2>Third parties</h2>
-<p>
-  The app does not integrate any analytics, advertising, or crash-reporting SDKs, and
-  does not share data with any third party, because no data is collected in the
-  first place.
-</p>
+  <h2>5. Advertising</h2>
+  <p>
+    The free version shows ads supplied by <strong>Google AdMob</strong>. AdMob may collect device and
+    advertising identifiers (including your Android Advertising ID) and use them to select and measure
+    ads. See
+    <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>.
+    You can reset or delete your Advertising ID in Android Settings.
+  </p>
+  <p>You can turn ads off entirely by purchasing Pro. Pro users see no ads.</p>
 
-<h2>Children's privacy</h2>
-<p>
-  The app does not knowingly collect any information from anyone, including children,
-  since it collects no information at all.
-</p>
+  <h2>6. Permissions we ask for</h2>
+  <ul>
+    <li><strong>Photos and media</strong> — only so you can pick images to convert into a PDF. We read the images you choose and nothing else.</li>
+    <li><strong>Folder access</strong> — granted by you through Android’s folder picker, so the app can save finished PDFs where you chose.</li>
+  </ul>
+  <p>The app requests no other permissions. It does not use your camera, microphone, location, or contacts.</p>
 
-<h2>Changes to this policy</h2>
-<p>
-  If this policy changes, the updated version will be posted at this same address
-  with a revised effective date.
-</p>
+  <h2>7. Keeping and deleting data</h2>
+  <p>
+    The only record we hold is the anonymous ID and its purchase status. Uninstalling the app removes all
+    local files and settings. To have the anonymous purchase record deleted, email
+    <a href="mailto:dot.cart.inc@gmail.com">dot.cart.inc@gmail.com</a> — note that deleting it may also
+    remove your ability to restore a Pro purchase.
+  </p>
 
-<h2>Contact</h2>
-<p>
-  Questions about this policy can be sent to
-  <a href="mailto:dot.cart.inc@gmail.com">dot.cart.inc@gmail.com</a>.
-</p>
+  <h2>8. Children</h2>
+  <p>
+    This app isn’t directed at children under 13, and we don’t knowingly collect information from them.
+  </p>
 
-<footer>
-  <p>This page is the privacy policy for the Image to PDF converter Android app.</p>
-</footer>
+  <h2>9. Service providers</h2>
+  <ul>
+    <li><a href="https://firebase.google.com/support/privacy">Google Firebase</a> — anonymous ID and purchase status</li>
+    <li><a href="https://policies.google.com/privacy">Google AdMob</a> — advertising (free version only)</li>
+    <li><a href="https://policies.google.com/privacy">Google Play</a> — payments and purchase verification</li>
+  </ul>
 
+  <h2>10. Changes</h2>
+  <p>
+    If this policy changes we’ll update this page and the date above. Material changes will be noted in
+    the app’s release notes.
+  </p>
+
+  <footer>
+    Dot Cart Inc · <a href="mailto:dot.cart.inc@gmail.com">dot.cart.inc@gmail.com</a>
+  </footer>
+
+</div>
 </body>
 </html>
